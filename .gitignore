@@ -1,0 +1,11 @@
+node_modules/
+dist/
+_versao-1/
+.env
+sobre-mim.md
+# particular: não vai para o repositório público
+CLAUDE.md
+.claude/
+docs/
+public/carlos.png
+public/carlos-original.webp
