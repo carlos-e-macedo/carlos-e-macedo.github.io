@@ -29,6 +29,7 @@ export default function App() {
             <div className="acoes">
               <a className="botao" href="#projetos">Ver projetos</a>
               <a className="botao vazado" href="#contato">Quero um site ou aplicativo</a>
+              <a className="botao vazado" href="/curriculo-carlos-oliveira.pdf" download>Baixar currículo</a>
             </div>
           </div>
           <figure className="retrato">
@@ -63,12 +64,12 @@ export default function App() {
                   </svg>
                   <span><small>Disponível no</small>Google Play</span>
                 </a>
-                {/* sem link: o Carlos ainda não tem o endereço na App Store */}
+                {/* publicado na App Store; falta só o endereço para virar link */}
                 <span className="selo">
                   <svg viewBox="0 0 16 16" width="26" height="26" aria-hidden="true" fill="currentColor">
                     <path d="M11.200.2c.1 1-.3 1.900-.9 2.600-.6.7-1.600 1.300-2.500 1.200-.1-.9.3-1.900.9-2.500C9.300.8 10.400.3 11.200.2Zm2.9 11.2c-.4 1-.6 1.400-1.200 2.300-.8 1.200-1.800 2.600-3.100 2.600-1.200 0-1.500-.8-3-.7-1.600 0-1.900.8-3.100.7-1.300 0-2.300-1.300-3-2.500C-1.400 10.700-.5 6.200 1.600 4.900c1-.7 2.300-1 3.300-.6.900.3 1.500.8 2.3.8.8 0 1.300-.4 2.4-.8 1.300-.4 2.700 0 3.700 1.2-3 1.700-2.600 5.500.8 5.900Z" />
                   </svg>
-                  <span><small>Em breve na</small>App Store</span>
+                  <span><small>Disponível na</small>App Store</span>
                 </span>
               </div>
             </div>
